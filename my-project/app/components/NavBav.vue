@@ -15,7 +15,8 @@
           <a href="#" class="text-gray-700 hover:text-red-600 pb-4 border-b-4 border-transparent hover:border-red-600">ซื้อ-ขาย</a>
           <a href="#" class="text-gray-700 hover:text-red-600 pb-4 border-b-4 border-transparent hover:border-red-600">ข้อมูลรถ</a>
           <a href="#" class="text-gray-700 hover:text-red-600 pb-4 border-b-4 border-transparent hover:border-red-600">แพ็กเกจ</a>
-          <a href="#" class="text-gray-700 hover:text-red-600 pb-4 border-b-4 border-transparent hover:border-red-600">บทความ</a>
+          <nuxt-link to="/questions" class="text-gray-700 hover:text-red-600 pb-4 border-b-4 border-transparent hover:border-red-600">คำถามที่พบบ่อย</nuxt-link>
+          <nuxt-link to="/about" class="text-gray-700 hover:text-red-600 pb-4 border-b-4 border-transparent hover:border-red-600">เกี่ยวกับ</nuxt-link>
         </nav>
 
         <div class="flex items-center space-x-3">
@@ -25,6 +26,10 @@
       </div>
     </div>
   </header>
+  
+  <main>
+    <nuxt-page />
+  </main>
 </template>
 
 <script setup>

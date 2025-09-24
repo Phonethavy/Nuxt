@@ -14,5 +14,12 @@ export default defineNuxtConfig({
     plugins: [
       tailwindcss()
     ]
-  }
+  },
+// runtimeConfig: {
+//     public: {
+//       // ใช้ชื่อตัวแปรใหม่ที่ขึ้นต้นด้วย NUXT_PUBLIC_
+//       apiUrl: process.env.NUXT_PUBLIC_API_URL || "http://localhost:3000"
+//     }
+//   }
+  
 })

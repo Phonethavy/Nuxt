@@ -1,5 +1,11 @@
+// tsconfig.json
 {
-  // https://nuxt.com/docs/guide/concepts/typescript
+ "compilerOptions": {
+    "types": [
+      "@types/node",
+      "node"
+    ]
+  },
   "files": [],
   "references": [
     {
