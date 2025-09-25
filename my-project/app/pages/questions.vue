@@ -36,12 +36,14 @@
       </div>
     </div>
   </div>
+  <AppFooter />
 </template>
 
 <script setup>
-import NavBav from '~/components/NavBav.vue';
+import NavBav from '~/components/index/NavBav.vue';
 import { ref, computed, onMounted } from 'vue';
 import API_PATHS from '~/config/apiPath.ts';
+import AppFooter from '~/components/AppFooter.vue';
 
 const items = ref([]);
 const selectedId = ref(null);

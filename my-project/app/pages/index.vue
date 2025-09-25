@@ -5,13 +5,15 @@
     <Categories />
     <BrandsRow />
     <ListingsGrid />
+    <AppFooter />
   </div>
 </template>
 
 <script setup>
-import NavBav from '~/components/NavBav.vue';
-import HeroSearch from '~/components/HeroSearch.vue';
-import Categories from '~/components/Categories.vue';
-import BrandsRow from '~/components/BrandsRow.vue';
-import ListingsGrid from '~/components/ListingsGrid.vue';
+import NavBav from '~/components/index/NavBav.vue';
+import HeroSearch from '~/components/index/HeroSearch.vue';
+import Categories from '~/components/index/Categories.vue';
+import BrandsRow from '~/components/index/BrandsRow.vue';
+import ListingsGrid from '~/components/index/ListingsGrid.vue';
+import AppFooter from '~/components/AppFooter.vue';
 </script>
