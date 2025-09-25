@@ -10,5 +10,5 @@
 </template>
 
 <script setup>
-import NavBav from '~/components/NavBav.vue';
+import NavBav from '~/components/index/NavBav.vue';
 </script>

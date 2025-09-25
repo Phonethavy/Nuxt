@@ -4,8 +4,10 @@
     class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden relative cursor-pointer block"
   >
     
-    <div v-if="product.isVip" class="absolute top-2 left-2 bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-lg shadow-md z-10">
-      <span class="mr-1">🔥</span> VIP
+    <div v-if="product.isVip" 
+         class="absolute top-2 right-2 bg-gradient-to-r from-orange-500 to-red-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10 flex items-center space-x-1">
+      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+      <span>VIP</span>
     </div>
 
     <img 
@@ -44,7 +46,6 @@ const props = defineProps({
   product: {
     type: Object,
     required: true,
-    // ต้องมี id อยู่ใน Object นี้
   }, 
 });
 </script>

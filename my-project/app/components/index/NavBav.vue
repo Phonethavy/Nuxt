@@ -26,8 +26,10 @@
         </nav>
 
         <div class="flex items-center space-x-3">
-          <button
-            class="hidden sm:inline-block px-4 py-2 border border-gray-300 rounded-full text-gray-700">เข้าสู่ระบบ</button>
+          <NuxtLink to="/auth"
+            class="hidden sm:inline-block px-4 py-2 border border-gray-300 rounded-full text-gray-700 hover:bg-gray-100 transition">
+            เข้าสู่ระบบ
+          </NuxtLink>
           <button class="inline-block px-4 py-2 bg-red-600 text-white rounded-full font-semibold">ลงขาย ฟรี!</button>
         </div>
       </div>
